@@ -1,4 +1,4 @@
 Welcome to the truck-scale wiki!
 
-* [[Discript]]
+* [[Description]]
 * [[About our team]]
