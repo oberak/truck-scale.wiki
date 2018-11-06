@@ -24,6 +24,7 @@ $ connect to pi@[your IP]   using default password "raspberry"
 ### Install SSH Client for windows
   * download: https://mremoteng.org/
   * Install
+
   * connect to Raspberry Pi
 
 ### Cannot connect error
