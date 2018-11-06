@@ -25,11 +25,11 @@ $ connect to pi@[your IP]   using default password "raspberry"
   * download: https://mremoteng.org/
   * Install
   * Open
-  ** choose connection ( Server )
-  ** Hostname/IP ( 192.168.16.111 )
-  ** Username ( pi )
-  ** password ( raspberry)
-  ** Protocol ( SSH version 2 )
+  * choose connection ( Server )
+  * Hostname/IP ( 192.168.16.111 )
+  * Username ( pi )
+  * password ( raspberry)
+  * Protocol ( SSH version 2 )
   * connect to Raspberry Pi
 
 ### Cannot connect error
