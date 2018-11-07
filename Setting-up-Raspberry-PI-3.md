@@ -32,6 +32,14 @@ $ connect to pi@[your IP]   using default password "raspberry"
   * Protocol ( SSH version 2 )
   * connect to Raspberry Pi
 
+  * $ sudo apt-get update
+  * $ sudo apt-get dist-upgrade
+  * $ curl -sl https://deb.nodesource.com/setup_8.x | sudo -E bash -
+  * $ sudo apt-get install -y nodejs
+  * $ node -v
+
+### Go to GPIO
+
 ### Cannot connect error
 ```
 Go to terminal
