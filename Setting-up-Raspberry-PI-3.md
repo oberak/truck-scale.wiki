@@ -46,3 +46,6 @@ Go to terminal
 $ open.ssh
 If same ip address=> delete
 ```
+
+### install electron
+ * $ sudo npm install -g electron --unsafe-perm=true --allow-root
