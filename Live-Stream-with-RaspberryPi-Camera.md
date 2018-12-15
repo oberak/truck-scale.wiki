@@ -66,9 +66,7 @@ Defaults to 25.
 Flip the video horizontally.
 
 Disabled by default.
-```
 -y, --vertical-flip
-```
 Flip the video vertically.
 
 Disabled by default.
