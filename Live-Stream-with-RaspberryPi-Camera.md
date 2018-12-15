@@ -21,6 +21,7 @@ Options:
 
 Commands:
   start [options]  start streaming video from the raspberry pi camera module
+```
 Options
 -v, --version
 Output the version number.
@@ -100,12 +101,13 @@ raspi-live only supports streaming video from the Raspberry Pi camera module. He
 ```
   * raspi-live uses FFmpeg, a video conversion command-line utility, to process the streaming H.264 video that the Raspberry Pi camera module outputs. Version 4.0 or higher is required. Here's how to install it on your Raspberry Pi:
 ```
-Download and configure FFmpeg via:
-sudo apt-get install libomxil-bellagio-dev
-wget -O ffmpeg.tar.bz2 https://ffmpeg.org/releases/ffmpeg-snapshot-git.tar.bz2
-tar xvjf ffmpeg.tar.bz2
-cd ffmpeg
-sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-omx --enable-omx-rpi --enable-nonfree
+## Download and configure FFmpeg via:
+$ sudo apt-get install libomxil-bellagio-dev
+$ wget -O ffmpeg.tar.bz2 https://ffmpeg.org/releases/ffmpeg-snapshot-git.tar.bz2
+$ tar xvjf ffmpeg.tar.bz2
+$ cd ffmpeg
+$ sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-omx --enable-omx-rpi --enable-nonfree
+```
 If you're working with a Raspbery Pi 2 or 3, then run sudo make -j4 to build FFmpeg. If you're working with a Raspberry Pi Zero, then run sudo make.
 Install FFmpeg via sudo make install regardless of the model of your Raspberry Pi.
 Delete the FFmpeg directory and tar file that were created during the download process in Step 1. FFmpeg has been installed so they are no longer needed.
