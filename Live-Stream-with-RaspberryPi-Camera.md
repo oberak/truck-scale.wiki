@@ -114,7 +114,7 @@ If you're working with a Raspbery Pi 2 or 3, then run sudo make -j4 to build FFm
 Install FFmpeg via sudo make install regardless of the model of your Raspberry Pi.
 Delete the FFmpeg directory and tar file that were created during the download process in Step 1. FFmpeg has been installed so they are no longer needed.
 ```
-## CLI
+## LCI
 ```
 Install it globally:
 $ npm install raspi-live -g
