@@ -4,9 +4,9 @@
 
 ```
 
-Run it via a simple command line interface:
-
-*raspi-live start
+## Run it via a simple command line interface:
+```
+$ raspi-live start
 The server will start serving the streaming files on /camera. Point streaming video players to /camera/livestream.m3u8 for HLS or /camera/livestream.mpd for DASH.
 
 Usage
