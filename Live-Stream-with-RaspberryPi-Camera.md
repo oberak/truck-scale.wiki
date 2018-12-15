@@ -22,7 +22,9 @@ Commands:
   start [options]  start streaming video from the raspberry pi camera module
 ```
 Options
+```
 -v, --version
+```
 Output the version number.
 
 -h, --help
