@@ -38,38 +38,30 @@ start [options]
 Start streaming video from the raspberry pi camera module.
 
 Options
-```
 -d, --directory
-```
 The directory used to host the streaming video files. Those concerned about the long-term health of their pi's SD card may opt to point raspi-live to a RAMDisk so that the files are only stored in memory. However, this also means that you will be unable to recover any of the footage if the power is cut.
 
 Defaults to /home/<USERNAME>/camera but /srv/camera is recommended as raspi-live is a server.
-```
 -f, --format
-```
 hls (default)
 dash
-```
+
 -w, --width
-```
 Video resolution width.
 
 Defaults to 1280.
-```
+
 -h, --height
-```
 Video resolution height.
 
 Defaults to 720.
-```
+
 -r, --framerate
-```
 Number of video frames per second.
 
 Defaults to 25.
-```
+
 -x, --horizontal-flip
-```
 Flip the video horizontally.
 
 Disabled by default.
@@ -79,27 +71,23 @@ Disabled by default.
 Flip the video vertically.
 
 Disabled by default.
-```
+
 -c, --compression-level
-```
 Level the video is compressed for download via the internet. Value must be between 0 and 9.
 
 Defaults to 9.
-```
+
 -t, --time
-```
 The duration of the streaming video file in seconds.
 
 Defaults to 2.
-```
+
 -l, --list-size
-```
 The number of streaming video files included in the playlist.
 
 Defaults to 10.
-```
+
 -s, --storage-size
-```
 The number of streaming video files stored after they cycle out of the playlist. This is useful in cases where you want to look at previously recorded footage. The streaming video files are 2 seconds long by default so to have a 24-hour cycle of recorded video, specify 43200 (make sure to have enough storage space).
 
 Defaults to 10.
