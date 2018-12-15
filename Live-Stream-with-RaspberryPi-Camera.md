@@ -113,7 +113,7 @@ $ sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-omx --en
 If you're working with a Raspbery Pi 2 or 3, then run sudo make -j4 to build FFmpeg. If you're working with a Raspberry Pi Zero, then run sudo make.
 Install FFmpeg via sudo make install regardless of the model of your Raspberry Pi.
 Delete the FFmpeg directory and tar file that were created during the download process in Step 1. FFmpeg has been installed so they are no longer needed.
-```
+
 ## LCI
 ```
 Install it globally:
