@@ -90,7 +90,7 @@ Defaults to 10.
 Port number the server runs on.
 
 Defaults to 8080.
-
+```
 ## Install
 ```
 Raspberry Pi Camera module
