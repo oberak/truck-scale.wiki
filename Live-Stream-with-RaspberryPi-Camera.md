@@ -38,6 +38,7 @@ start [options]
 Start streaming video from the raspberry pi camera module.
 
 Options
+```
 -d, --directory
 The directory used to host the streaming video files. Those concerned about the long-term health of their pi's SD card may opt to point raspi-live to a RAMDisk so that the files are only stored in memory. However, this also means that you will be unable to recover any of the footage if the power is cut.
 
