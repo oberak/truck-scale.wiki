@@ -26,8 +26,9 @@ Options
 -v, --version
 ```
 Output the version number.
-
+```
 -h, --help
+```
 Output information on how to use the command line interface.
 
 Commands
