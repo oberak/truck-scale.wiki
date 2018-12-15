@@ -1,8 +1,7 @@
 ##raspi-live
 ```
-NPM Donate
-
 raspi-live is a Node.js Express webserver that takes streaming video from the Raspberry Pi Camera module and makes it available on the web via HLS or DASH.
+```
 
 Run it via a simple command line interface:
 
