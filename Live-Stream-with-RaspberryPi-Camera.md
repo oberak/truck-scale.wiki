@@ -91,7 +91,8 @@ Port number the server runs on.
 
 Defaults to 8080.
 
-Install
+# Install
+```
 Raspberry Pi Camera module
 raspi-live only supports streaming video from the Raspberry Pi camera module. Here's a the official documentation on how to connect and configure it: https://www.raspberrypi.org/documentation/usage/camera/.
 
