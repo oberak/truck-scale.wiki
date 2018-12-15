@@ -113,21 +113,25 @@ $ sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-omx --en
 If you're working with a Raspbery Pi 2 or 3, then run sudo make -j4 to build FFmpeg. If you're working with a Raspberry Pi Zero, then run sudo make.
 Install FFmpeg via sudo make install regardless of the model of your Raspberry Pi.
 Delete the FFmpeg directory and tar file that were created during the download process in Step 1. FFmpeg has been installed so they are no longer needed.
-CLI
+```
+### CLI
+```
 Install it globally:
+$ npm install raspi-live -g
+$ raspi-live --help
 
-npm install raspi-live -g
-raspi-live --help
 Or use npx:
-
-npx raspi-live --help
-Video Stream Playback
+$ npx raspi-live --help
+```
+## Video Stream Playback
+```
 raspi-live is only concerned with streaming video from the camera module and does not offer a playback solution.
-
+```
 Browser support between the different streaming formats varies so in most cases a JavaScript playback library will be necessary. For more information on this, check out Mozilla's article on the subject.
 
-Performance
+## Performance
+```
 HLS and DASH inherently have latency baked into the technology. To reduce this, set the time option to 1 or .5 seconds and increase the list and storage size via the list-size and storage-size options. Ideally, there should be 12 seconds of video in the list and 50 seconds of video in storage.
-
+```
 Keywords
 none
