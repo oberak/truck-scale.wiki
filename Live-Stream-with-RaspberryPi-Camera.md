@@ -32,7 +32,9 @@ Output the version number.
 Output information on how to use the command line interface.
 
 Commands
+```
 start [options]
+```
 Start streaming video from the raspberry pi camera module.
 
 Options
