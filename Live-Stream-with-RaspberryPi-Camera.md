@@ -7,8 +7,8 @@
 ```
 $ raspi-live start
 The server will start serving the streaming files on /camera. Point streaming video players to /camera/livestream.m3u8 for HLS or /camera/livestream.mpd for DASH.
-
-Usage
+```
+## Usage
 $ raspi-live --help
 Usage: raspi-live [options] [command]
 
